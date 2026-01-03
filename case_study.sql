@@ -525,7 +525,7 @@ Enter value for tdate: 16-jun-2015
 Enter value for amount: 55000
 Enter value for transaction_type: credit
 old   1: insert into Transactions values(&transaction_id,&account_id,'&Tdate',&amount,'&transaction_type')
-new   1: insert into Transactions values(202,101,'16-jun-2015',55000,'credit')
+new   1: insert into Transactions values(202,101,'16-jun-2015',55000,'withdwal')
 
 1 row created.
 
@@ -555,9 +555,9 @@ SQL> select* from Transactions;
 
 TRANSACTION_ID ACCOUNT_ID TDATE         AMOUNT TRANSACTION_TYPE                                                                                                                                         
 -------------- ---------- --------- ---------- --------------------                                                                                                                                     
-           201        100 20-AUG-15       5200 deposite                                                                                                                                                 
-           202        101 16-JUN-15      55000 credit                                                                                                                                                   
+           201        100 20-AUG-15       5200 deposit                                                                                                                                                 
+           202        101 16-JUN-15      55000 withdwal                                                                                                                                                   
            203        100 16-JUN-24       2500 deposit                                                                                                                                                  
-           204        103 18-DEC-08       8500 deposite                                                                                                                                                 
+           204        103 18-DEC-08       8500 deposit                                                                                                                                                 
 
 SQL> spool on
